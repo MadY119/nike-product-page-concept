@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="store-page">
+    <header class="top-bar" id="topBar">
+      <div class="brand-logo">Logo</div>
+
+      <div class="nav-area">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#">About</a>
+          <a href="#">Store</a>
+          <a href="#">Contacts</a>
+        </nav>
+
+        <div class="cart-area">
+          <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Open shopping cart" aria-expanded="false">
+            <img src="assets/icon-cart.svg" alt="" />
+            <span id="cartBadge">0</span>
+          </button>
+
+          <div class="cart-panel" id="cartPanel">
+            <h3>Your Shopping Cart</h3>
+            <div class="cart-item">
+              <img src="assets/product-1.png" alt="Product" id="cartImage" />
+              <div>
+                <p id="cartName">Urban Flex Sneaker</p>
+                <strong id="cartQty">0</strong>
+                <small id="cartPrice"></small>
+              </div>
+            </div>
+
+            <button class="clear-cart" id="clearCart" type="button">
+              <img src="assets/icon-trash.svg" alt="" />
+              Empty Shopping Cart
+            </button>
+            <button class="primary-btn" type="button">Finish Shopping</button>
+          </div>
+        </div>
+
+        <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <img src="assets/icon-menu.svg" alt="" />
+        </button>
+      </div>
+    </header>
+
+    <main class="product-layout">
+      <section class="product-gallery">
+        <div class="gallery-window">
+          <div class="image-stage" id="imageStage">
+            <img id="activeImage" src="assets/product-1.png" alt="Product Image" />
+          </div>
+        </div>
+
+        <div class="gallery-nav">
+          <button class="gallery-arrow" id="prevImage" type="button" aria-label="Previous image">
+            <img src="assets/icon-arrow-left.svg" alt="" />
+          </button>
+          <div class="gallery-dots" id="galleryDots"></div>
+          <button class="gallery-arrow" id="nextImage" type="button" aria-label="Next image">
+            <img src="assets/icon-arrow-right.svg" alt="" />
+          </button>
+        </div>
+      </section>
+
+      <section class="product-details">
+        <div class="details-inner">
+          <div class="product-heading">
+            <h1 id="productTitle">Urban Flex Sneaker</h1>
+            <p id="productCode">UF-2026</p>
+          </div>
+
+          <div class="price-row">
+            <strong id="salePrice"></strong>
+            <span id="regularPrice"></span>
+          </div>
+
+          <div class="product-options">
+            <div class="option-block">
+              <h3>Size</h3>
+              <div class="size-dropdown" id="sizeDropdown">
+                <button class="field-control size-button" id="sizeButton" type="button" aria-expanded="false">
+                  <span id="currentSize">40</span>
+                  <img src="assets/icon-chevron.svg" alt="" />
+                </button>
+                <ul class="size-menu" id="sizeMenu">
+                  <li>38</li>
+                  <li>39</li>
+                  <li>40</li>
+                  <li>41</li>
+                  <li>42</li>
+                  <li>43</li>
+                  <li>44</li>
+                  <li>45</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="option-block quantity-block">
+              <h3>Quantity</h3>
+              <div class="field-control quantity-control">
+                <input id="quantityInput" type="number" value="1" readonly aria-label="Quantity" />
+                <button id="minusQty" type="button" aria-label="Decrease quantity">
+                  <img src="assets/icon-minus.svg" alt="" />
+                </button>
+                <button id="plusQty" type="button" aria-label="Increase quantity">
+                  <img src="assets/icon-plus.svg" alt="" />
+                </button>
+              </div>
+              <p class="stock-error" id="stockError">We only have 5 items in stock.</p>
+            </div>
+          </div>
+
+          <div class="thumb-list" id="thumbList"></div>
+
+          <div class="button-row" id="buttonRow">
+            <button class="primary-btn add-cart-btn" id="addCart" type="button">
+              <img src="assets/icon-cart-white.svg" alt="" />
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
